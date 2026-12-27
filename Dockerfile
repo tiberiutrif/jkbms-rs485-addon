@@ -47,7 +47,7 @@ RUN apk update \
         --fetch-timeout=300000 \
         --fetch-retry-mintimeout=20000 \
         --fetch-retry-maxtimeout=120000 \
-    && npm rebuild --build-from-source @serialport/bindings-cpp \
+    && npm rebuild @serialport/bindings-cpp \
     && npm cache clear --force \
     && echo "StrictHostKeyChecking no" >> /etc/ssh/ssh_config \
     && apk del --no-cache --purge .build-dependencies \
