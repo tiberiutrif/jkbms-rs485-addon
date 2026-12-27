@@ -9,6 +9,9 @@
   "scripts": {
     "start": "node $NODE_OPTIONS node_modules/node-red/red.js"
   },
+  "allowScripts": {
+    "@serialport/bindings-cpp": true
+  },
   "dependencies": {
     "bcryptjs": "*",
     "js-yaml": "*",
